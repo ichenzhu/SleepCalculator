@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.calculator-section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.calculator-section:last-child {
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+    text-align: center;
+}
+
+.time-selector {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.hour-selector,
+.minute-selector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-display {
+    font-size: 3em;
+    font-weight: bold;
+    color: #667eea;
+    width: 100px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.time-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.time-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s;
+}
+
+.time-btn:hover {
+    background: #5568d3;
+}
+
+.colon {
+    font-size: 3em;
+    font-weight: bold;
+    color: #667eea;
+    margin-top: -20px;
+}
+
+.ampm-selector {
+    display: flex;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+.ampm-btn {
+    background: #e0e0e0;
+    color: #666;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.ampm-btn.active {
+    background: #667eea;
+    color: white;
+}
+
+.ampm-btn:hover {
+    background: #5568d3;
+}
+
+.calculate-btn {
+    display: block;
+    width: 100%;
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-bottom: 20px;
+}
+
+.calculate-btn:hover {
+    background: #5568d3;
+}
+
+.result {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;
+}
+
+.result.show {
+    display: block;
+}
+
+.result h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.result-text {
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.time-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.time-item {
+    background: #667eea;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.info-section {
+    text-align: center;
+    padding: 20px;
+    background: #f0f4ff;
+    border-radius: 10px;
+}
+
+.info-text {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95em;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    .time-display {
+        font-size: 2.5em;
+        width: 80px;
+    }
+    
+    .colon {
+        font-size: 2.5em;
+    }
+    
+    .time-btn {
+        padding: 6px 12px;
+        font-size: 0.9em;
+    }
+    
+    .ampm-btn {
+        padding: 12px 15px;
+        font-size: 0.9em;
+    }
+}
